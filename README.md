@@ -113,32 +113,43 @@
 
 EXPAMPLE :
 
-  YouTube playlist URL: https://youtube.com/playlist?list=PFIHDSIUFRoXR544fVPPZhJHjiodfsneeajk544a
-  Enter Spotify playlist name: MINE
+YouTube playlist URL: https://youtube.com/playlist?list=YOUR_PLAYLIST_ID
+Enter Spotify playlist name: MINE
 
-  Connected to Spotify!
+✓ Connected to Spotify!
 
-  Reading YouTube playlist...
-  Deprecated Feature: Support for Python version 3.9 has been deprecated. Please update to Python 3.10 or above
-  Found 103 videos.
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+       READING YOUTUBE PLAYLIST
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
-  Searching Spotify...
+✓ Found 103 videos.
 
-  [1/103] FOUND: Love - Santali
-  [3/103] FOUND: Mujer de Rizos - Chico cometa
-  [4/103] FOUND: ...baby one more time - The Marías
-  [5/103] FOUND: Shikayat - AUR
-  [6/103] FOUND: Brutus - Em Beihold
-  [7/103] FOUND: Red Flags (feat. Montaigne) - Tom Cardy
-  [8/103] FOUND: A Man Without Love - Engelbert Humperdinck
-  [9/103] FOUND: Zara Zara Behekta Hai - Mannara Chopra
-  [10/103] FOUND: Kiss Kiss Kiss - AKASAKI
-  [11/103] FOUND: Feel Good Inc. - Gorillaz
-  [12/103] FOUND: Nadi - Hardbone boy
-  [13/103] FOUND: Savariya Parnaye - Divana
-  [14/103] FOUND: Sundar Gori - SAZ
-  [15/103] FOUND: Mayabono Biharini - Somlata Acharyya Chowdhury
-  [16/103] FOUND: Tomake Chai - Arijit Singh
-  [17/103] FOUND: Bam Lehri - Rhymster
-  ....
-& So on ....
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+       SEARCHING SPOTIFY
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+[1/103] ✓ Love - Santali
+[2/103] ✓ Mujer de Rizos - Chico cometa
+[3/103] ✓ ...baby one more time - The Marías
+[4/103] ✓ Shikayat - AUR
+[5/103] ✓ Brutus - Em Beihold
+[6/103] ✓ Red Flags - Tom Cardy
+[7/103] ✓ A Man Without Love - Engelbert Humperdinck
+
+...
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+          TRANSFER SUMMARY
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Total songs found       : 103
+Successfully added      : 98
+Could not find          : 5
+
+✓ Playlist created successfully!
+
+Unmatched songs saved to: unmatched_songs.txt
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+             DONE!
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
