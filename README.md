@@ -113,6 +113,9 @@
 
 EXPAMPLE :
 
+## Example Output
+
+```text
 YouTube playlist URL: https://youtube.com/playlist?list=YOUR_PLAYLIST_ID
 Enter Spotify playlist name: MINE
 
@@ -125,7 +128,7 @@ Enter Spotify playlist name: MINE
 ✓ Found 103 videos.
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-       SEARCHING SPOTIFY
+          SEARCHING SPOTIFY
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 [1/103] ✓ Love - Santali
@@ -148,8 +151,10 @@ Could not find          : 5
 
 ✓ Playlist created successfully!
 
-Unmatched songs saved to: unmatched_songs.txt
+Unmatched songs saved to:
+unmatched_songs.txt
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-             DONE!
+                 DONE!
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+```
