@@ -58,6 +58,8 @@
   SPOTIPY_CLIENT_SECRET=your_client_secret
   SPOTIPY_REDIRECT_URI=http://127.0.0.1:8888/callback
   ```
+  <img width="1400" height="1001" alt="yIqxQohLC8dMNqy2A1Q9kqdhIHcURVQ00ik2mjdviaPsucGA28ukIxKL2fil-5SkUmjFpEc5B7L1mh-_Lkxg33OKJNNsvzvcMR58aFchaI9JD-frFg5GibEtcC3ce4dKp-kTg2Dmc5b_qABsN7R2X4FpnCm2XibnqUznbbVLmql5E4JoBcTU2xpZeru8x9lh" src="https://github.com/user-attachments/assets/baa3a549-460e-49f0-894e-a2f91d40b219" />
+
 
   Replace the placeholder values with your actual credentials.
 
